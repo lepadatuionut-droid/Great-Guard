@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Great Guard | Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand-group">
+      <a href="index.html" class="brand">
+        <img src="images/greatguard-logo.png"
+             alt="Great Guard Security logo"
+             style="height:32px">
+      </a>
+      <span class="brand-tag">Where professionalism meets security</span>
+    </div>
+
+    <button class="hamburger" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="sectors.html">Sectors</a>
+      <a href="why-us.html">Why Great Guard</a>
+      <a href="about.html">About</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- STICKY HERO + OFFICE CONTACT DETAILS -->
+  <section class="page-hero hero-sticky">
+    <div class="container hero-split">
+
+      <div class="hero-copy">
+        <div class="badge">Contact</div>
+        <h1>Contact Great Guard Security.</h1>
+        <p>
+          For general enquiries, service requests or urgent support, please use
+          the forms below or contact our London office by phone or email.
+        </p>
+      </div>
+
+      <aside class="hero-office">
+        <div class="card hover-lift">
+          <div class="card-title">Office &amp; contact details</div>
+          <p class="card-sub">
+            Our team will allocate your enquiry to the most appropriate manager.
+            For urgent matters, please call us by phone.
+          </p>
+          <ul>
+            <li><strong>Email:</strong> info@greatguard.co.uk</li>
+            <li><strong>Phone (London):</strong> 0203 967 8381</li>
+            <li><strong>Service area:</strong> Nationwide security cover</li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- TWO SECTIONS SIDE BY SIDE -->
+  <section class="section">
+    <div class="container forms-split">
+
+      <!-- LEFT: GENERAL CONTACT FORM -->
+      <div class="form-block">
+        <h2>Send us a message</h2>
+        <form action="#" method="post">
+          <label>
+            <span>First name</span>
+            <input type="text" name="first-name">
+          </label>
+          <label>
+            <span>Last name</span>
+            <input type="text" name="last-name">
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email">
+          </label>
+          <label>
+            <span>Subject</span>
+            <input type="text" name="subject">
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5"></textarea>
+          </label>
+          <button type="submit" class="btn-primary">Submit form</button>
+        </form>
+      </div>
+
+      <!-- RIGHT: QUOTE REQUEST FORM -->
+      <div class="form-block">
+        <h2>Request a Security Service Quote</h2>
+        <p class="muted">
+          Provide as much detail as possible so we can return an accurate, tailored quote.
+        </p>
+
+        <form class="quote-form" action="#" method="post">
+
+          <!-- CONTACT & COMPANY DETAILS -->
+          <section>
+            <h3>Contact &amp; Company Details</h3>
+
+            <label>
+              <span>Your Name</span>
+              <input type="text" name="client-name" required>
+            </label>
+
+            <label>
+              <span>Phone Number</span>
+              <input type="text" name="phone" required>
+            </label>
+
+            <label>
+              <span>Email Address</span>
+              <input type="email" name="quote-email" required>
+            </label>
+
+            <label>
+              <span>Company Name (optional)</span>
+              <input type="text" name="company">
+            </label>
+          </section>
+
+          <!-- LOCATION -->
+          <section>
+            <h3>Site Location</h3>
+
+            <label>
+              <span>Full Address</span>
+              <input type="text" name="site-address" required>
+            </label>
+
+            <label>
+              <span>Postcode</span>
+              <input type="text" name="postcode" required>
+            </label>
+          </section>
+
+          <!-- SERVICE REQUIREMENTS -->
+          <section>
+            <h3>Service Requirements</h3>
+            <label>
+              <span>Type of Service Needed</span>
+              <select name="service-type" required>
+                <option value="">Select Service</option>
+                <option>Manned Guarding</option>
+                <option>Mobile Patrols</option>
+                <option>CCTV Monitoring</option>
+                <option>Event Security</option>
+                <option>Keyholding</option>
+                <option>Alarm Response</option>
+                <option>Construction Security</option>
+                <option>Other (specify below)</option>
+              </select>
+            </label>
+
+            <label>
+              <span>If “Other”, please describe</span>
+              <input type="text" name="service-other">
+            </label>
+          </section>
+
+          <!-- DATES & HOURS -->
+          <section>
+            <h3>Schedule &amp; Duration</h3>
+
+            <label>
+              <span>Preferred Start Date</span>
+              <input type="date" name="start-date" required>
+            </label>
+
+            <label>
+              <span>End Date (optional)</span>
+              <input type="date" name="end-date">
+            </label>
+
+            <label>
+              <span>Contract Duration</span>
+              <select name="duration">
+                <option value="Ongoing">Ongoing</option>
+                <option value="Temporary">Temporary</option>
+                <option value="One-off event">One-off event</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Required Security Hours</span>
+              <select name="hours" required>
+                <option value="">Select Option</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+                <option>Night</option>
+                <option>24/7</option>
+              </select>
+            </label>
+          </section>
+
+          <!-- SITE DETAILS -->
+          <section>
+            <h3>Site Details</h3>
+            <label>
+              <span>Property Type</span>
+              <select name="property-type" required>
+                <option value="">Select Type</option>
+                <option>Residential</option>
+                <option>Business / Office</option>
+                <option>Construction Site</option>
+                <option>Warehouse</option>
+                <option>Retail</option>
+                <option>Event Venue</option>
+                <option>Other</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Size / Area Description</span>
+              <textarea name="site-size" rows="4"></textarea>
+            </label>
+
+            <label>
+              <span>Risk Level / Known Concerns</span>
+              <textarea name="risk-info"
+                        rows="4"
+                        placeholder="Any hazards, vulnerabilities or specific risks…"></textarea>
+            </label>
+          </section>
+
+          <!-- PAST INCIDENTS -->
+          <section>
+            <h3>Past Incidents</h3>
+            <label>
+              <span>Previous thefts, vandalism, or other security issues</span>
+              <textarea name="incidents" rows="4"></textarea>
+            </label>
+          </section>
+
+          <!-- BUDGET -->
+          <section>
+            <h3>Budget (Optional)</h3>
+            <label>
+              <span>Budget Range (if known)</span>
+              <input type="text" name="budget" placeholder="e.g., £500–£1,000 per week">
+            </label>
+          </section>
+
+          <button type="submit" class="btn-primary">Request Quote</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span>&copy; <span id="year"></span> Great Guard Security. All rights reserved.</span>
+  <span>info@greatguard.co.uk · 0203 967 8381</span>
+  <a href="#">Privacy</a>
+  <a href="#">Cookies</a>
+  <a href="#">Terms</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
